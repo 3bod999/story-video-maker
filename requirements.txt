@@ -1,0 +1,14 @@
+flask
+moviepy
+faster-whisper
+ollama
+numpy
+torch
+soundfile
+qwen-tts
+pillow
+imageio-ffmpeg
+
+# Optional: only needed for the YouTube upload feature
+google-api-python-client
+google-auth-oauthlib
