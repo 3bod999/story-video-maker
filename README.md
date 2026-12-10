@@ -12,6 +12,8 @@ Upload one or more background clips in the browser. The app then:
 
 Everything runs locally through a browser UI — no API keys are needed for video generation (Ollama and the TTS model run on your machine). Only the optional YouTube upload needs Google OAuth credentials.
 
+**Repository:** [github.com/3bod999/story-video-maker](https://github.com/3bod999/story-video-maker) · Owner: [@3bod999](https://github.com/3bod999) · Default branch: `main`
+
 ---
 
 ## Table of contents
@@ -26,6 +28,7 @@ Everything runs locally through a browser UI — no API keys are needed for vide
 - [Caption sync notes](#caption-sync-notes)
 - [YouTube upload](#youtube-upload)
 - [Project layout](#project-layout)
+- [Results](#results)
 - [HTTP endpoints](#http-endpoints)
 - [Troubleshooting](#troubleshooting)
 - [License](#license)
@@ -75,7 +78,7 @@ Python packages:
 ## Installation
 
 ```bash
-git clone <your-repo-url> story-video-maker
+git clone https://github.com/3bod999/story-video-maker.git
 cd story-video-maker
 
 python -m venv .venv
@@ -209,6 +212,7 @@ story-video-maker/
 ├── README.md            # this file
 ├── requirements.txt     # Python dependencies
 ├── .gitignore           # generated media, secrets, caches
+├── results/             # put sample results / screenshots here for the README
 ├── web_jobs/            # temporary uploads and renders (created at runtime)
 └── output/
     └── 2026-12-10_143012/
@@ -218,6 +222,20 @@ story-video-maker/
 ```
 
 `web_jobs/`, `output/`, `client_secrets.json`, and `youtube_token.json` are all created/generated at runtime and are not tracked by Git.
+
+---
+
+## Results
+
+Generated videos are written to `output/<timestamp>/` as one `.mp4` and one matching `.txt` per video (the `.txt` holds the title, description, story, and settings used). Those batches are ignored by Git.
+
+Use the tracked **`results/`** folder for anything you want to keep in the repository — for example a sample finished short, before/after screenshots, or a screenshot of the web UI. Drop your files there and reference them from this README, e.g.:
+
+```markdown
+![Sample output](results/sample-output.png)
+```
+
+The folder currently contains a `.gitkeep` file so it exists in a fresh clone; replace it with your own results whenever you're ready.
 
 ---
 
@@ -255,4 +273,4 @@ story-video-maker/
 
 ## License
 
-Add your license here (e.g. MIT) before publishing, or remove this section if the project is private.
+No license has been added yet. Add a `LICENSE` file (for example MIT) before publishing, or keep this repository private.

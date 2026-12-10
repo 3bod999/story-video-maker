@@ -24,6 +24,15 @@ client_secrets.json
 youtube_token.json
 *.json.token
 
+# Keep sample results in the repo even though media is ignored above
+!results/*.mp4
+!results/*.mov
+!results/*.mkv
+!results/*.webm
+!results/*.png
+!results/*.jpg
+!results/*.txt
+
 # Local environment / editor
 .env
 .idea/
